@@ -13,7 +13,7 @@
 * Ürün ekleme, düzenleme, aktif ürün durumu, stok girişi ve kritik stok takibi[cite: 11].
 * Tarih aralığına göre satış geçmişi filtreleme, kasa kırılımı, grafik görünümü ve Excel'e aktarım[cite: 12].
 
-## Teknolojile
+## Teknolojiler
 * C#, Windows Forms[cite: 12]
 * Entity Framework[cite: 12]
 * Microsoft SQL Server[cite: 12]
